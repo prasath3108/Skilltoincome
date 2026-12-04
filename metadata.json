@@ -1,0 +1,6 @@
+{
+  "name": "Skill to Income Planner",
+  "description": "AI-powered Skill to Income Planner and Local Business & Part-Time Job Ecosystem powered by SQLite and Ollama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
